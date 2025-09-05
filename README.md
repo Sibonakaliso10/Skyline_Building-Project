@@ -1,1 +1,1 @@
-# Skyline_Building-Project
+# Skyline_Building-Project A vibrant city skyline built with layered HTML and styled using CSS variables, gradients, and responsive design. Foreground and background buildings feature dynamic shapes and colorful windows, while a radial sky sets the mood. Dark mode transforms the scene into a sleek nighttime silhouette.
